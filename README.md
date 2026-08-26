@@ -6,7 +6,7 @@ This repo contains all the projects I made just for fun. This is my sandbox worl
 
 ### Projects
 
-- [Loading-Bar](Loading-Bar\Loading-bar.cpp)
+- [Loading-Bar](Loading-Bar)
 
 ### Coming Soon...
 
