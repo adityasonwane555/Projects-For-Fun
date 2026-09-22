@@ -7,7 +7,8 @@ This repo contains all the projects I made just for fun. This is my sandbox worl
 ### Projects
 
 - [Loading-Bar](Loading-Bar)
-- [AI agent Orchestration](AI-Orchestrator)
+- [AI Agent Orchestration](AI-Orchestrator)
+- [Tokenizer]()
 
 ### Coming Soon...
 
